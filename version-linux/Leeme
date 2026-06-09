@@ -1,0 +1,6 @@
+Compilación:
+g++ -o bmp main.cpp BMP.cpp brightness_xmml.o -pthread
+
+Opcional (OpenMP):
+g++ -o bmp main.cpp BMP.cpp brightness_xmml.o -pthread -fopenmp
+
